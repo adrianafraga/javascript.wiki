@@ -22,4 +22,4 @@ Em Javascript há diversos tipos de dados disponíveis, tais como:
 * Array
 * Objeto
 
-Nesta aula vamos nos focar nos quatro primeiros tipos, e estudaremos os Arrays e Objetos posteriormente no curso.
+
