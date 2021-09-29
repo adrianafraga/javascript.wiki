@@ -22,4 +22,12 @@ Em Javascript há diversos tipos de dados disponíveis, tais como:
 * Array
 * Objeto
 
+# Como trabalhamos com variáveis em Javascript
+
+* Variável é um área da memória onde o programa armazena dados momentaneamente.
+* Os nomes de variáveis podem começar com uma letra ou um undescore (_)
+* Os caracteres seguintes podem ser letras, números, underscores e o cifrão.
+* Também é possível usar letras acentuadas, caracteres escapados e outros caracteres Unicode, a partir da versão JS 1.5.
+* O nome de uma variável sempre deve passar uma boa ideia do que ela representa. Deve ter um contexto.
+* Se um nome for composto (mais de uma palavra), recomento usando
 
